@@ -743,19 +743,85 @@
     "hindex": 16,
     "years": [
       {
-        "year": 2007,
-        "works_count": 1,
-        "oa_works_count": 0,
-        "cited_by_count": 0
+        "year": 2026,
+        "works_count": 13,
+        "oa_works_count": 7,
+        "cited_by_count": 197
       },
       {
-        "year": 2008,
-        "works_count": 1,
-        "oa_works_count": 0,
-        "cited_by_count": 0
+        "year": 2025,
+        "works_count": 34,
+        "oa_works_count": 14,
+        "cited_by_count": 230
       },
       {
-        "year": 2011,
+        "year": 2024,
+        "works_count": 20,
+        "oa_works_count": 6,
+        "cited_by_count": 206
+      },
+      {
+        "year": 2023,
+        "works_count": 16,
+        "oa_works_count": 9,
+        "cited_by_count": 212
+      },
+      {
+        "year": 2022,
+        "works_count": 10,
+        "oa_works_count": 5,
+        "cited_by_count": 123
+      },
+      {
+        "year": 2021,
+        "works_count": 10,
+        "oa_works_count": 4,
+        "cited_by_count": 102
+      },
+      {
+        "year": 2020,
+        "works_count": 12,
+        "oa_works_count": 3,
+        "cited_by_count": 63
+      },
+      {
+        "year": 2019,
+        "works_count": 11,
+        "oa_works_count": 6,
+        "cited_by_count": 30
+      },
+      {
+        "year": 2018,
+        "works_count": 11,
+        "oa_works_count": 9,
+        "cited_by_count": 25
+      },
+      {
+        "year": 2017,
+        "works_count": 7,
+        "oa_works_count": 4,
+        "cited_by_count": 15
+      },
+      {
+        "year": 2016,
+        "works_count": 3,
+        "oa_works_count": 3,
+        "cited_by_count": 9
+      },
+      {
+        "year": 2015,
+        "works_count": 2,
+        "oa_works_count": 2,
+        "cited_by_count": 4
+      },
+      {
+        "year": 2014,
+        "works_count": 1,
+        "oa_works_count": 0,
+        "cited_by_count": 2
+      },
+      {
+        "year": 2013,
         "works_count": 2,
         "oa_works_count": 0,
         "cited_by_count": 0
@@ -767,88 +833,22 @@
         "cited_by_count": 0
       },
       {
-        "year": 2013,
+        "year": 2011,
         "works_count": 2,
         "oa_works_count": 0,
         "cited_by_count": 0
       },
       {
-        "year": 2014,
+        "year": 2008,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 2
+        "cited_by_count": 0
       },
       {
-        "year": 2015,
-        "works_count": 2,
-        "oa_works_count": 2,
-        "cited_by_count": 4
-      },
-      {
-        "year": 2016,
-        "works_count": 3,
-        "oa_works_count": 3,
-        "cited_by_count": 9
-      },
-      {
-        "year": 2017,
-        "works_count": 7,
-        "oa_works_count": 4,
-        "cited_by_count": 15
-      },
-      {
-        "year": 2018,
-        "works_count": 11,
-        "oa_works_count": 9,
-        "cited_by_count": 25
-      },
-      {
-        "year": 2019,
-        "works_count": 11,
-        "oa_works_count": 6,
-        "cited_by_count": 30
-      },
-      {
-        "year": 2020,
-        "works_count": 12,
-        "oa_works_count": 3,
-        "cited_by_count": 63
-      },
-      {
-        "year": 2021,
-        "works_count": 10,
-        "oa_works_count": 4,
-        "cited_by_count": 102
-      },
-      {
-        "year": 2022,
-        "works_count": 10,
-        "oa_works_count": 5,
-        "cited_by_count": 123
-      },
-      {
-        "year": 2023,
-        "works_count": 16,
-        "oa_works_count": 9,
-        "cited_by_count": 212
-      },
-      {
-        "year": 2024,
-        "works_count": 20,
-        "oa_works_count": 6,
-        "cited_by_count": 206
-      },
-      {
-        "year": 2025,
-        "works_count": 34,
-        "oa_works_count": 14,
-        "cited_by_count": 230
-      },
-      {
-        "year": 2026,
-        "works_count": 13,
-        "oa_works_count": 7,
-        "cited_by_count": 197
+        "year": 2007,
+        "works_count": 1,
+        "oa_works_count": 0,
+        "cited_by_count": 0
       }
     ]
   }
