@@ -24,7 +24,7 @@ try:
     if key: url+='?'+urllib.parse.urlencode({'api_key':key})
     a=get(url)
     if (a.get('orcid') or '').rstrip('/').split('/')[-1]!='0000-0003-1698-5126': raise ValueError('ORCID mismatch')
-    data['openalex']=dict(updated=now,works=a['works_count'],citations=a['cited_by_count'],hindex=a['summary_stats']['h_index'],years=sorted(a['counts_by_year'],key=lambda x:x['year']))
+    data['openalex']=dict(updated=now,works=a['works_count'],citations=a['cited_by_count'],hindex=a['summary_stats']['h_index'],years=sorted(a['counts_by_year'],key=lambda x:x['year'],reverse=True))
 except Exception as e: print('OpenAlex:',e)
 if not data: raise SystemExit('No verified source available')
 p.parent.mkdir(exist_ok=True)
