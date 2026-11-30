@@ -1,0 +1,855 @@
+{
+  "orcid": {
+    "updated": "2026-11-30T23:17:06.767402+00:00",
+    "works": [
+      {
+        "title": "Socioenvironmental Vulnerability Profiles and Health Expenditure in Mexican Households Using Data Science",
+        "year": "2026",
+        "venue": "Big Data and Cognitive Computing",
+        "doi": "10.3390/bdcc10090284"
+      },
+      {
+        "title": "Job satisfaction in technology-based companies: an approach from happiness, organizational resilience, and personality.",
+        "year": "2026",
+        "venue": "Mendeley Data",
+        "doi": "10.17632/wc9yc4z77r.1"
+      },
+      {
+        "title": "Additional file 1 of Job satisfaction in technology-based companies: an approach from happiness, organizational resilience, and personality",
+        "year": "2026",
+        "venue": "figshare",
+        "doi": "10.6084/m9.figshare.35018690.v1"
+      },
+      {
+        "title": "Additional file 2 of Job satisfaction in technology-based companies: an approach from happiness, organizational resilience, and personality",
+        "year": "2026",
+        "venue": "figshare",
+        "doi": "10.6084/m9.figshare.35018693"
+      },
+      {
+        "title": "Job satisfaction in technology-based companies: an approach from happiness, organizational resilience, and personality",
+        "year": "2026",
+        "venue": "BMC Psychology",
+        "doi": "10.1186/s40359-026-05292-w"
+      },
+      {
+        "title": "Job satisfaction in technology-based companies: an approach from happiness, organizational resilience, and personality",
+        "year": "2026",
+        "venue": "figshare",
+        "doi": "10.6084/m9.figshare.c.8841104"
+      },
+      {
+        "title": "Well-being-oriented capabilities as drivers of AI implementation: the roles of happiness management, complex leadership and digital infrastructure",
+        "year": "2026",
+        "venue": "Management Research: Journal of the Iberoamerican Academy of Management",
+        "doi": "10.1108/MRJIAM-01-2026-1924"
+      },
+      {
+        "title": "Business Performance, Social Networks, and Workforce Mental Health in Post-COVID-19 Barranquilla, Colombia",
+        "year": "2026",
+        "venue": "IEEE Engineering Management Review",
+        "doi": "10.1109/EMR.2025.3575426"
+      },
+      {
+        "title": "De la complejidad al valor: Ecosistemas organizacionales en práctica",
+        "year": "2026",
+        "venue": null,
+        "doi": "10.52501/cc.395.08"
+      },
+      {
+        "title": "An Agile Management Framework for IoT Projects: Lessons from Architecture-Centered Case Studies",
+        "year": "2026",
+        "venue": "IEEE Engineering Management Review",
+        "doi": "10.1109/emr.2026.3736762"
+      },
+      {
+        "title": "CRISP-NET Management Playbook: An Operational framework for the Governance of Data Science Projects in Digital Supply Chains",
+        "year": "2026",
+        "venue": "IEEE Engineering Management Review",
+        "doi": "10.1109/EMR.2026.3684382"
+      },
+      {
+        "title": "Human-Centered Digital Transformation for SMEs: Integrating Artificial Intelligence, Organizational Happiness, and Strategic Competitiveness",
+        "year": "2026",
+        "venue": null,
+        "doi": "10.2991/978-94-6239-779-8_15"
+      },
+      {
+        "title": "Managing digital transformation in Industry 4.0: from technological innovation to organizational and social impact",
+        "year": "2025",
+        "venue": "Transactions on Energy Systems and Engineering Applications",
+        "doi": null
+      },
+      {
+        "title": "Managing digital transformation in Industry 4.0: from technological innovation to organizational and social impact",
+        "year": "2025",
+        "venue": "Transactions on Energy Systems and Engineering Applications",
+        "doi": "10.32397/tesea.vol6.n2.964"
+      },
+      {
+        "title": "Construct Definition: TICs - ACAP (PACAP/RACAP) - DI",
+        "year": "2025",
+        "venue": "Zenodo",
+        "doi": "10.5281/zenodo.17835764"
+      },
+      {
+        "title": "AI-RMF-Governed, Zero-Trust Architecture for AI-Enabled IoTaaS: An Industrial Perspective",
+        "year": "2025",
+        "venue": "2025 IEEE Global Conference on Artificial Intelligence and Internet of Things (GCAIoT)",
+        "doi": "10.1109/gcaiot68269.2025.11275565"
+      },
+      {
+        "title": "REPORTE TÉCNICO DEL DESARROLLO TECNOLÓGICO (SOFTWARE) PyProjectManagementSIM 1.0",
+        "year": "2025",
+        "venue": "Universidad Autónoma de Baja California",
+        "doi": "10.5281/zenodo.20501425"
+      },
+      {
+        "title": "AI in New Product Development: Opportunities, Applications, and Managerial Implications",
+        "year": "2025",
+        "venue": "IEEE Engineering Management Review",
+        "doi": "10.1109/EMR.2024.3499749"
+      },
+      {
+        "title": "AI-Driven Design of Educational Presentations: Insights from Teachers' Experiences",
+        "year": "2025",
+        "venue": null,
+        "doi": "10.1109/BCC63751.2025.11725587"
+      },
+      {
+        "title": "Invisible No More: The Chiara Project's US-Mexico Geospatial Analysis of Violence and Service Access for Women",
+        "year": "2025",
+        "venue": null,
+        "doi": "10.1109/BCC63751.2025.11725696"
+      },
+      {
+        "title": "Permaculture in Mexicali, Mexico: Sustainable Policies, Circular Economy, and Knowledge Management for Extreme Weather Resilience",
+        "year": "2025",
+        "venue": "Circular Economy and Sustainability",
+        "doi": "10.1007/s43615-025-00574-8"
+      },
+      {
+        "title": "Water Stress Monitoring Applications, Artificial Intelligence and Remote Sensing",
+        "year": "2025",
+        "venue": null,
+        "doi": "10.1109/BCC63751.2025.11725637"
+      },
+      {
+        "title": "Transforming happiness management in Spanish SMEs: the role of consultants",
+        "year": "2025",
+        "venue": "Humanities and Social Sciences Communications",
+        "doi": "10.1057/s41599-025-05534-z"
+      },
+      {
+        "title": "CRISP-NET: Integration of the CRISP-DM Model with Network Analysis",
+        "year": "2025",
+        "venue": "Machine Learning and Knowledge Extraction",
+        "doi": "10.3390/make7030101"
+      },
+      {
+        "title": "Building Climate Resilience in Mexicali: Permaculture, Circular Economy, and Sustainable Policies",
+        "year": "2025",
+        "venue": "2025 IEEE Technology and Engineering Management Society Conference - Global (TEMSCON Global)",
+        "doi": "10.1109/temsconglobal64363.2025.11238327"
+      },
+      {
+        "title": "AI Tools for Creating Educational Presentations: Teachers Experiences and Perspectives on Designing Engaging Content",
+        "year": "2025",
+        "venue": null,
+        "doi": "10.1109/TEMSCONLATAM65810.2025.11238981"
+      },
+      {
+        "title": "Multi-Objective Optimization and Simulation for Enhancing Aerospace Supply Chain Efficiency.",
+        "year": "2025",
+        "venue": null,
+        "doi": "10.1109/TEMSCONLATAM65810.2025.11238590"
+      },
+      {
+        "title": "The Disruptive Impact of Artificial Intelligence in the Mexican Labor Market: Barriers and Opportunities",
+        "year": "2025",
+        "venue": "2025 IEEE Technology and Engineering Management Society (TEMSCON LATAM)",
+        "doi": "10.1109/temsconlatam65810.2025.11238518"
+      },
+      {
+        "title": "Integration of YOLOv8 Small and MobileNet V3 Large for Efficient Bird Detection and Classification on Mobile Devices",
+        "year": "2025",
+        "venue": "AI",
+        "doi": "10.3390/ai6030057"
+      },
+      {
+        "title": "Database of Youth's Happiness Through Social Networks, Psychological Factors and Socioeconomic Factors",
+        "year": "2025",
+        "venue": "Zenodo",
+        "doi": "10.5281/zenodo.15009199"
+      },
+      {
+        "title": "Database of Youth's Happiness Through Social Networks, Psychological Factors and Socioeconomic Factors",
+        "year": "2025",
+        "venue": "Zenodo",
+        "doi": "10.5281/zenodo.15009198"
+      },
+      {
+        "title": "The Marketing-Happiness Paradox: Exploring Technological Consumer Behavior",
+        "year": "2025",
+        "venue": "Revista Empresa y Humanismo",
+        "doi": "10.15581/015.XXVIII.1.19-52"
+      },
+      {
+        "title": "Tijuana River Restoration",
+        "year": "2025",
+        "venue": "OSF",
+        "doi": "10.17605/osf.io/2k7tb"
+      },
+      {
+        "title": "Sinergia de IA y Factores Humanos: Innovación y Complejidad en el Desarrollo de Nuevos Productos en la Industria 4.0",
+        "year": "2024",
+        "venue": "Revista Iberoamericana de Complejidad y Ciencias Económicas",
+        "doi": "10.48168/ricce.v2n4p77"
+      },
+      {
+        "title": "Exploring the determinants of happiness in Mexico: The interplay of social networks, psychological well-being, and socioeconomic factors",
+        "year": "2024",
+        "venue": "Transactions on Energy Systems and Engineering Applications",
+        "doi": null
+      },
+      {
+        "title": "Exploring the determinants of happiness in Mexico: The interplay of social networks, psychological well-being, and socioeconomic factors",
+        "year": "2024",
+        "venue": "Transactions on Energy Systems and Engineering Applications",
+        "doi": "10.32397/tesea.vol5.n2.636"
+      },
+      {
+        "title": "Database of permacultural adoption responses in Mexicali, BC, Mexico. based on Circular Economy, Knowledge Management, and Sustainability policies",
+        "year": "2024",
+        "venue": "Zenodo",
+        "doi": "10.5281/zenodo.14241604"
+      },
+      {
+        "title": "Database of permacultural adoption responses in Mexicali, BC, Mexico. based on Circular Economy, Knowledge Management, and Sustainability policies",
+        "year": "2024",
+        "venue": "Zenodo",
+        "doi": "10.5281/zenodo.14241605"
+      },
+      {
+        "title": "Navigating AI Adoption: An In-Depth Exploration of its Influence on Well-being",
+        "year": "2024",
+        "venue": "2024 IEEE Technology &amp;amp; Engineering Management Conference - Asia Pacific (TEMSCON-ASPAC)",
+        "doi": "10.1109/temscon-aspac62480.2024.11024679"
+      },
+      {
+        "title": "Digital Pathways: Prospective Analysis of ICTs’ Impact on Artisanal Cultural Practices’ Dissemination",
+        "year": "2024",
+        "venue": "2024 IEEE International Symposium on Technology and Society (ISTAS)",
+        "doi": "10.1109/istas61960.2024.10732744"
+      },
+      {
+        "title": "Multi-platform Communication Application for Children with Nonverbal Autism",
+        "year": "2024",
+        "venue": "2024 IEEE International Symposium on Technology and Society (ISTAS)",
+        "doi": "10.1109/istas61960.2024.10732665"
+      },
+      {
+        "title": "Literature review on the impact of hypertension and type 2 diabetes on teachers in Mexico: a complex thinking approach and ENSANUT data",
+        "year": "2024",
+        "venue": "2024 IEEE Colombian Conference on Communications and Computing (COLCOM)",
+        "doi": "10.1109/colcom62950.2024.10720260"
+      },
+      {
+        "title": "Transforming Higher Education: The Role of ICT in Baja California Before and After the COVID-19 Pandemic",
+        "year": "2024",
+        "venue": "2024 IEEE Colombian Conference on Communications and Computing (COLCOM)",
+        "doi": "10.1109/colcom62950.2024.10720271"
+      },
+      {
+        "title": "AI at Work: Performance Paradigms in the Age of Automation from the OCDE",
+        "year": "2024",
+        "venue": "2024 Portland International Conference on Management of Engineering and Technology (PICMET)",
+        "doi": "10.23919/picmet64035.2024.10653232"
+      },
+      {
+        "title": "Improving Attendance to Achieve Organizational Goals: A Case Study of Human-Centered Design in a Small US Plant-Based Food Manufacturer",
+        "year": "2024",
+        "venue": "2024 Portland International Conference on Management of Engineering and Technology (PICMET)",
+        "doi": "10.23919/picmet64035.2024.10653448"
+      },
+      {
+        "title": "Automation of productive machinery. Bases for an innovative business model",
+        "year": "2024",
+        "venue": "2024 IEEE Technology and Engineering Management Society (TEMSCON LATAM)",
+        "doi": "10.1109/temsconlatam61834.2024.10717704"
+      },
+      {
+        "title": "Dynamic Capabilities in the Industry and Their Impact on the Introduction of Technologies",
+        "year": "2024",
+        "venue": "2024 IEEE Technology and Engineering Management Society (TEMSCON LATAM)",
+        "doi": "10.1109/temsconlatam61834.2024.10717743"
+      },
+      {
+        "title": "Enhancing Production Efficiency: Application of Project Management Methodologies in Electronics Manufacturing Industry",
+        "year": "2024",
+        "venue": "2024 IEEE Technology and Engineering Management Society (TEMSCON LATAM)",
+        "doi": "10.1109/temsconlatam61834.2024.10717822"
+      },
+      {
+        "title": "Manufacturing in Industry 4.0: A Scoping Review of Open Innovation Practices and Future Research",
+        "year": "2024",
+        "venue": "2024 IEEE Technology and Engineering Management Society (TEMSCON LATAM)",
+        "doi": "10.1109/temsconlatam61834.2024.10717814"
+      },
+      {
+        "title": "The Challenge of Big Data and Machine Learning Optimizing Banana Yields in Ecuador",
+        "year": "2024",
+        "venue": "2024 IEEE Technology and Engineering Management Society (TEMSCON LATAM)",
+        "doi": "10.1109/temsconlatam61834.2024.10717709"
+      },
+      {
+        "title": "The Teacher in Education 4.0: An Analysis of Key Competencies for the Economic-Administrative Area",
+        "year": "2024",
+        "venue": "2024 IEEE Technology and Engineering Management Society (TEMSCON LATAM)",
+        "doi": "10.1109/temsconlatam61834.2024.10717771"
+      },
+      {
+        "title": "Emotional wage, happiness at work and organisational justice as triggers for happiness management",
+        "year": "2024",
+        "venue": "Journal of Management Development",
+        "doi": "10.1108/JMD-02-2023-0046"
+      },
+      {
+        "title": "Guest editorial: Happiness management – A holy grail to be discovered by companies in the age of artificial intelligence",
+        "year": "2024",
+        "venue": "Journal of Management Development",
+        "doi": "10.1108/jmd-04-2024-513"
+      },
+      {
+        "title": "Impact of AI on employee well-being and decision-making: Insights from OECD member countries",
+        "year": "2023",
+        "venue": "2023 IEEE Global Conference on Artificial Intelligence and Internet of Things (GCAIoT)",
+        "doi": "10.1109/gcaiot61060.2023.10385121"
+      },
+      {
+        "title": "Efficiency Enhancement of G.729 Codec through SIMD Instructions for Developing IT Solutions",
+        "year": "2023",
+        "venue": "2023 IEEE Colombian Caribbean Conference (C3)",
+        "doi": "10.1109/c358072.2023.10436196"
+      },
+      {
+        "title": "Pursuit of well-being: Uncovering key variables impacting citizens’ happiness in Mexico",
+        "year": "2023",
+        "venue": "2023 IEEE Colombian Caribbean Conference (C3)",
+        "doi": "10.1109/c358072.2023.10436283"
+      },
+      {
+        "title": "RF Design through Open Innovation, Design Thinking, and FODA Analysis: An Innovative Application",
+        "year": "2023",
+        "venue": "2023 IEEE Colombian Caribbean Conference (C3)",
+        "doi": "10.1109/c358072.2023.10436124"
+      },
+      {
+        "title": "Strategic Roadmapping for Technological Change",
+        "year": "2023",
+        "venue": "IEEE Technology and Engineering Management Society Body of Knowledge (TEMSBOK)",
+        "doi": "10.1002/9781119987635.ch3"
+      },
+      {
+        "title": "Internal and External Happiness Triggers for Customer Behaviour Motivations",
+        "year": "2023",
+        "venue": "15TH GLOBAL CONFERENCE ON BUSINESS AND SOCIAL SCIENCES ON 14 - 15 SEPTEMBER 2023, NOVOTEL BANGKOK PLATINUM PRATUNAM, THAILAND",
+        "doi": "10.35609/gcbssproceeding.2023.1(82)"
+      },
+      {
+        "title": "A Complexity-based Framework for Social Product Development",
+        "year": "2023",
+        "venue": "Procedia CIRP",
+        "doi": "10.1016/j.procir.2023.05.009"
+      },
+      {
+        "title": "A framework for technology-based product development socialization from a complex thinking approach",
+        "year": "2023",
+        "venue": "OSF",
+        "doi": "10.17605/osf.io/f7kxa"
+      },
+      {
+        "title": "Cultural Hierarchies, Leadership, and Employee Happiness",
+        "year": "2023",
+        "venue": "IEEE Engineering Management Review",
+        "doi": "10.1109/EMR.2023.3275188"
+      },
+      {
+        "title": "Eco-Innovation as a Positive and Happy Industry Externality: Evidence from Mexico",
+        "year": "2023",
+        "venue": "Sustainability (Switzerland)",
+        "doi": "10.3390/su15086417"
+      },
+      {
+        "title": "Guest editorial: Exploring happiness in the workplace as an essential theme for developing managers post-pandemic",
+        "year": "2023",
+        "venue": "Journal of Management Development",
+        "doi": "10.1108/JMD-07-2023-512"
+      },
+      {
+        "title": "Human Factors, Innovation and Technology, and Cluster Strategies as Triggers of New Product Development",
+        "year": "2023",
+        "venue": "Procedia CIRP",
+        "doi": "10.1016/j.procir.2023.03.090"
+      },
+      {
+        "title": "Reality or utopia? The happiness of university academics in their professional performance: evidence from an emerging country (Mexico)",
+        "year": "2023",
+        "venue": "Management Decision",
+        "doi": "10.1108/MD-02-2023-0299"
+      },
+      {
+        "title": "Redes Sociales y Competencias Digitales en la Gestión de Felicidad de Emprendedores Tecnológicos.",
+        "year": "2023",
+        "venue": "Anduli",
+        "doi": "10.12795/anduli.2023.i23.09"
+      },
+      {
+        "title": "Strategic roadmapping for technological change",
+        "year": "2023",
+        "venue": "IEEE Technology and Engineering Management Society Body of Knowledge (TEMSBOK)",
+        "doi": null
+      },
+      {
+        "title": "Synthetic electronic medical records to support scientific research and technological development in Baja California",
+        "year": "2023",
+        "venue": "OSF",
+        "doi": "10.17605/osf.io/7qyb3"
+      },
+      {
+        "title": "Elements of organizational justice as determinants of job satisfaction and internship rotation in the era of Happiness Management",
+        "year": "2022",
+        "venue": "Global Conference on Business and Social Sciences Proceeding",
+        "doi": "10.35609/gcbssproceeding.2022.1(7)"
+      },
+      {
+        "title": "Guest editorial: Happiness management: key factors for sustainability and organizational communication in the age of Industry 4.0",
+        "year": "2022",
+        "venue": "Corporate Governance: The International Journal of Business in Society",
+        "doi": "10.1108/cg-05-2022-576"
+      },
+      {
+        "title": "An analysis of the relationship between marital status and happiness in entrepreneurs of the industry 4.0 era, from the perspective of the age variable",
+        "year": "2022",
+        "venue": "2022 IEEE Technology and Engineering Management Conference (TEMSCON EUROPE)",
+        "doi": "10.1109/temsconeurope54743.2022.9801940"
+      },
+      {
+        "title": "Knowledge Complexity and Collective Intelligence Development in Technology Based-Firms",
+        "year": "2022",
+        "venue": "2022 IEEE Technology and Engineering Management Conference (TEMSCON EUROPE)",
+        "doi": "10.1109/temsconeurope54743.2022.9802016"
+      },
+      {
+        "title": "Productivity in Technology-Based Firms from the Perspective of Work-Family Balance and Conflict",
+        "year": "2022",
+        "venue": "2022 IEEE Technology and Engineering Management Conference (TEMSCON EUROPE)",
+        "doi": "10.1109/temsconeurope54743.2022.9801932"
+      },
+      {
+        "title": "COLLECTIVE EMOTIONAL INTELLIGENCE IN IT FIRMS:THE ROLE OF SUBJECTIVE WELL-BEING AND HAPPINESS,ZBIOROWA INTELIGENCJA EMOCJONALNA W FIRMACH IT: ROLA SUBIEKTYWNEGO DOBROBYTU I SZCZĘŚCIA",
+        "year": "2022",
+        "venue": "Polish Journal of Management Studies",
+        "doi": "10.17512/pjms.2022.26.2.01"
+      },
+      {
+        "title": "DIMENSIONS OF ORGANISATIONAL JUSTICE IMPACT JOB SATISFACTION AND TURNOVER INTENTION IN EMERGING ECONOMICS,ROZMIARY WPŁYWU SPRAWIEDLIWOŚCI ORGANIZACYJNEJ NA ZADOWOLENIE Z PRACY I ZAMIAR OBROTU W GOSPODARKACH WSCHODZĄCYCH",
+        "year": "2022",
+        "venue": "Polish Journal of Management Studies",
+        "doi": "10.17512/pjms.2022.25.2.10"
+      },
+      {
+        "title": "Workplace happiness as a trinomial of organizational climate, academic satisfaction and organizational engagement",
+        "year": "2022",
+        "venue": "Corporate Governance (Bingley)",
+        "doi": "10.1108/CG-12-2020-0532"
+      },
+      {
+        "title": "Complejidad Social y Educación Superior. Análisis Crítico Basado en Agentes",
+        "year": "2021",
+        "venue": "Revista Ciencias de la Complejidad",
+        "doi": "10.48168/ccee012021-006"
+      },
+      {
+        "title": "Does Entrepreneurship Make You Happier? A Comparative Analysis Between Entrepreneurs and Wage Earners.",
+        "year": "2021",
+        "venue": "12th GLOBAL CONFERENCE ON BUSINESS AND SOCIAL SCIENCES",
+        "doi": "10.35609/gcbssproceeding.2021.12(14)"
+      },
+      {
+        "title": "Does Entrepreneurship Make You Happier? A Comparative Analysis between Entrepreneurs and Wage Earners",
+        "year": "2021",
+        "venue": "Sustainability",
+        "doi": "10.3390/su13189997"
+      },
+      {
+        "title": "Clusters, innovation networks and smes: A conceptual framework for the Baja California wine industry",
+        "year": "2021",
+        "venue": "2021 IEEE Technology and Engineering Management Conference - Europe, TEMSCON-EUR 2021",
+        "doi": "10.1109/TEMSCON-EUR52034.2021.9488648"
+      },
+      {
+        "title": "Knowledge-based factors regarding the development of Industry 4.0 in technology-based firms",
+        "year": "2021",
+        "venue": "2021 IEEE Technology and Engineering Management Conference - Europe, TEMSCON-EUR 2021",
+        "doi": "10.1109/TEMSCON-EUR52034.2021.9488639"
+      },
+      {
+        "title": "Postgraduate Administration Education: Profiles and Skills Contribution to the Knowledge Society",
+        "year": "2021",
+        "venue": "Lecture Notes in Networks and Systems",
+        "doi": "10.1007/978-3-030-80713-9_26"
+      },
+      {
+        "title": "Reading and happiness empirical evidence in Spanish students",
+        "year": "2021",
+        "venue": "Happiness Management and Social Marketing: A Wave of Sustainability and Creativity",
+        "doi": null
+      },
+      {
+        "title": "The Role of Digital Marketing for Aesthetic Tourism: Understanding Tourist Behavior",
+        "year": "2021",
+        "venue": "Lecture Notes in Networks and Systems",
+        "doi": "10.1007/978-3-030-80091-8_77"
+      },
+      {
+        "title": "The role of religion and marital status in happiness perception of Spanish Entrepreneurs. A concept to be explore in the Post COVID-19 era.",
+        "year": "2021",
+        "venue": "2021 IEEE Technology and Engineering Management Conference - Europe, TEMSCON-EUR 2021",
+        "doi": "10.1109/TEMSCON-EUR52034.2021.9488601"
+      },
+      {
+        "title": "Social networks and academic performance self-perception in business sciences students",
+        "year": "2020",
+        "venue": "Cuadernos de Administración",
+        "doi": "10.25100/cdea.v36i66.7761"
+      },
+      {
+        "title": "Are Spanish public employees happier in their job performance in the era of Industry 4.0?",
+        "year": "2020",
+        "venue": "11th GLOBAL CONFERENCE ON BUSINESS AND SOCIAL SCIENCES",
+        "doi": "10.35609/gcbssproceeding.2020.11(97)"
+      },
+      {
+        "title": "Are spanish public employees happier in their work performance in the industry 4.0 era?,Czy pracowniików publicznych w hiszpanii zadowala praca w erze przemysłu 4.0?",
+        "year": "2020",
+        "venue": "Polish Journal of Management Studies",
+        "doi": "10.17512/pjms.2020.22.1.07"
+      },
+      {
+        "title": "Does Money Makes Entrepreneurs Happy in the Age of Industries 4.0?",
+        "year": "2020",
+        "venue": "2020 IEEE Technology and Engineering Management Conference, TEMSCON 2020",
+        "doi": "10.1109/TEMSCON47658.2020.9140146"
+      },
+      {
+        "title": "Does the level of academic study influence the happiness of Spanish entrepreneurs in Industry 4.0?",
+        "year": "2020",
+        "venue": "2020 International Conference on Technology and Entrepreneurship - Virtual, ICTE-V 2020",
+        "doi": "10.1109/ICTE-V50708.2020.9114368"
+      },
+      {
+        "title": "Happiness perception in Spain, a SEM approach to evidence from the sociological research center",
+        "year": "2020",
+        "venue": "Quality and Quantity",
+        "doi": "10.1007/s11135-019-00955-w"
+      },
+      {
+        "title": "The Effect on Productivity of the 3P Methodology Applied to Production Processes for the Ventilation and Air Extraction Products Industry",
+        "year": "2020",
+        "venue": "2020 IEEE Technology and Engineering Management Conference, TEMSCON 2020",
+        "doi": "10.1109/TEMSCON47658.2020.9140149"
+      },
+      {
+        "title": "The Impact of COVID-19 on Innovation: Old Projections or New Expectations after the Pandemic?",
+        "year": "2020",
+        "venue": "IEEE Engineering Management Review",
+        "doi": "10.1109/EMR.2020.3016043"
+      },
+      {
+        "title": "The Role of Compassion in IT-Based Social Entrepreneurship",
+        "year": "2020",
+        "venue": "2020 IEEE Technology and Engineering Management Conference, TEMSCON 2020",
+        "doi": "10.1109/TEMSCON47658.2020.9140151"
+      },
+      {
+        "title": "El bienestar subjetivo a partir de la creatividad y la percepción de felicidad",
+        "year": "2019",
+        "venue": "Retos",
+        "doi": "10.17163/ret.n18.2019.09"
+      },
+      {
+        "title": "Síndrome de Burnout en estudiantes de las áreas de negocios que laboran en los call center de la Ciudad de Tijuana",
+        "year": "2019",
+        "venue": "Sotavento M.B.A.",
+        "doi": "10.18601/01233734.n31.06"
+      },
+      {
+        "title": "Applied decision making in design innovation management",
+        "year": "2019",
+        "venue": "Studies in Systems, Decision and Control",
+        "doi": "10.1007/978-3-030-17985-4_5"
+      },
+      {
+        "title": "Approach to work happiness from the point of view of sociology,Una aproximación a la felicidad laboral desde el punto de vista de la sociología",
+        "year": "2019",
+        "venue": "Espacios",
+        "doi": null
+      },
+      {
+        "title": "Employee happiness in the industry 4.0 Era: Insights from the spanish industrial sector",
+        "year": "2019",
+        "venue": "2019 IEEE Technology and Engineering Management Conference, TEMSCON 2019",
+        "doi": "10.1109/TEMSCON.2019.8813623"
+      },
+      {
+        "title": "La felicidad como predictor del rendimiento académico de los estudiantes universitarios. Un análisis comparativo entre México y España",
+        "year": "2019",
+        "venue": "Cauriensia. Revista anual de ciencias eclesiásticas",
+        "doi": "10.17398/2340-4256.14.407"
+      },
+      {
+        "title": "Measuring the effects of innovation in wine companies in Baja California",
+        "year": "2019",
+        "venue": "2019 IEEE Technology and Engineering Management Conference, TEMSCON 2019",
+        "doi": "10.1109/TEMSCON.2019.8813746"
+      },
+      {
+        "title": "New challenges in universities: Teaching social entrepreneurship",
+        "year": "2019",
+        "venue": "2019 IEEE Technology and Engineering Management Conference, TEMSCON 2019",
+        "doi": "10.1109/TEMSCON.2019.8813663"
+      },
+      {
+        "title": "Responsabilidad Social Universitaria. Desarrollo de competitividad organizacional desde el proceso educativo",
+        "year": "2018",
+        "venue": "Actualidades Investigativas en Educación",
+        "doi": "10.15517/aie.v18i3.34213"
+      },
+      {
+        "title": "Gestión de conocimiento en la competitividad del sector de TI. El caso de la región Tijuana – San Diego",
+        "year": "2018",
+        "venue": "Sotavento M.B.A.",
+        "doi": "10.18601/01233734.n29.04"
+      },
+      {
+        "title": "Implementación de clústeres de biotecnología. Estrategia de alto valor para impulsar el desarrollo regional",
+        "year": "2018",
+        "venue": "Sotavento M.B.A.",
+        "doi": "10.18601/01233734.n28.02"
+      },
+      {
+        "title": "Contributions of Knowledge Management to Firm Competitiveness from a Complexity Approach",
+        "year": "2018",
+        "venue": "2018 IEEE Technology and Engineering Management Conference, TEMSCON 2018",
+        "doi": "10.1109/TEMSCON.2018.8488416"
+      },
+      {
+        "title": "Factors Affecting Corporate Happiness within Technology-Based Firms in Andalucia",
+        "year": "2018",
+        "venue": "2018 IEEE Technology and Engineering Management Conference, TEMSCON 2018",
+        "doi": "10.1109/TEMSCON.2018.8488441"
+      },
+      {
+        "title": "Perception of cultural values in employees and their importance in performance in the maquiladora industry,Percepción de valores culturales en trabajadores y su importancia en el desempeño en la industria maquiladora",
+        "year": "2018",
+        "venue": "Contaduria y Administracion",
+        "doi": "10.22201/fca.24488410e.2018.1264"
+      },
+      {
+        "title": "Social Entrepreneurship as the Novel Approach to Modern Innovative Entrepreneurs",
+        "year": "2018",
+        "venue": "2018 IEEE Technology and Engineering Management Conference, TEMSCON 2018",
+        "doi": "10.1109/TEMSCON.2018.8488439"
+      },
+      {
+        "title": "PERCEPCIÓN DE COMPETITIVIDAD PERSONAL. UN ESTUDIO DESDE LA PERSPECTIVA DE LA FELICIDAD, EL BIENESTAR Y LA EDUCACIÓN EN EGRESADOS UNIVERSITARIOS",
+        "year": "2017",
+        "venue": "Revista de Estudios Empresariales. Segunda Época",
+        "doi": "10.17561/ree.v0i1.3187"
+      },
+      {
+        "title": "Assessing the role of knowledge and project management in the competitiveness of manufacturing firms in Baja California",
+        "year": "2017",
+        "venue": "Advances in Transdisciplinary Engineering",
+        "doi": "10.3233/978-1-61499-792-4-540"
+      },
+      {
+        "title": "Collaborative Systems for Knowledge Intensive Environments @ TEMSCON, 8-10 June 2017.",
+        "year": "2017",
+        "venue": "Unpublished",
+        "doi": "10.13140/rg.2.2.13075.27687"
+      },
+      {
+        "title": "Knowledge Management and Collaboration strategies for technology-based firms in Baja California",
+        "year": "2017",
+        "venue": "2017 IEEE Technology and Engineering Management Society Conference, TEMSCON 2017",
+        "doi": "10.1109/TEMSCON.2017.7998416"
+      },
+      {
+        "title": "Yammer: Investigating its impact on employee knowledge sharing during Product Development",
+        "year": "2017",
+        "venue": "2017 IEEE Technology and Engineering Management Society Conference, TEMSCON 2017",
+        "doi": "10.1109/TEMSCON.2017.7998410"
+      },
+      {
+        "title": "Business intelligence: Strategy for competitiveness development in technology-based firms,Inteligencia de negocios: Estrategia para el desarrollo de competitividad en empresas de base tecnológica",
+        "year": "2016",
+        "venue": "Contaduria y Administracion",
+        "doi": "10.1016/j.cya.2015.09.006"
+      },
+      {
+        "title": "Inteligencia de negocios: estrategia para el desarrollo de competitividad en empresas de base tecnológica",
+        "year": "2016",
+        "venue": "Contaduría y Administración",
+        "doi": null
+      },
+      {
+        "title": "Modelling complex systems with distributed agency and fuzzy inference systems. Knowledge-based curricula in higher education",
+        "year": "2016",
+        "venue": "Procedia Computer Science",
+        "doi": "10.1016/j.procs.2016.05.429"
+      },
+      {
+        "title": "Hybrid-Intelligent Mobile Indoor Location Using Wi-Fi Signals - Location Method Using Data Mining Algorithms and Type-2 Fuzzy Logic Systems",
+        "year": "2015",
+        "venue": "Proceedings of the 17th International Conference on Enterprise Information Systems",
+        "doi": "10.5220/0005369806090615"
+      },
+      {
+        "title": "Hybrid-intelligent mobile indoor location using Wi-Fi signals: Location method using Data Mining algorithms and Type-2 fuzzy logic systems",
+        "year": "2015",
+        "venue": "ICEIS 2015 - 17th International Conference on Enterprise Information Systems, Proceedings",
+        "doi": null
+      },
+      {
+        "title": "Extending NetLogo with interval Type-2 Fuzzy Inference Systems",
+        "year": "2014",
+        "venue": "2014 2nd World Conference on Complex Systems, WCCS 2014",
+        "doi": "10.1109/ICoCS.2014.7060897"
+      },
+      {
+        "title": "On the multi-agent modelling of complex knowledge society for business and management system using distributed agencies",
+        "year": "2011",
+        "venue": "Communications in Computer and Information Science",
+        "doi": "10.1007/978-3-642-22389-1_49"
+      }
+    ]
+  },
+  "openalex": {
+    "updated": "2026-11-30T23:17:06.767402+00:00",
+    "works": 158,
+    "citations": 1218,
+    "hindex": 16,
+    "years": [
+      {
+        "year": 2007,
+        "works_count": 1,
+        "oa_works_count": 0,
+        "cited_by_count": 0
+      },
+      {
+        "year": 2008,
+        "works_count": 1,
+        "oa_works_count": 0,
+        "cited_by_count": 0
+      },
+      {
+        "year": 2011,
+        "works_count": 2,
+        "oa_works_count": 0,
+        "cited_by_count": 0
+      },
+      {
+        "year": 2012,
+        "works_count": 2,
+        "oa_works_count": 1,
+        "cited_by_count": 0
+      },
+      {
+        "year": 2013,
+        "works_count": 2,
+        "oa_works_count": 0,
+        "cited_by_count": 0
+      },
+      {
+        "year": 2014,
+        "works_count": 1,
+        "oa_works_count": 0,
+        "cited_by_count": 2
+      },
+      {
+        "year": 2015,
+        "works_count": 2,
+        "oa_works_count": 2,
+        "cited_by_count": 4
+      },
+      {
+        "year": 2016,
+        "works_count": 3,
+        "oa_works_count": 3,
+        "cited_by_count": 9
+      },
+      {
+        "year": 2017,
+        "works_count": 7,
+        "oa_works_count": 4,
+        "cited_by_count": 15
+      },
+      {
+        "year": 2018,
+        "works_count": 11,
+        "oa_works_count": 9,
+        "cited_by_count": 25
+      },
+      {
+        "year": 2019,
+        "works_count": 11,
+        "oa_works_count": 6,
+        "cited_by_count": 30
+      },
+      {
+        "year": 2020,
+        "works_count": 12,
+        "oa_works_count": 3,
+        "cited_by_count": 63
+      },
+      {
+        "year": 2021,
+        "works_count": 10,
+        "oa_works_count": 4,
+        "cited_by_count": 102
+      },
+      {
+        "year": 2022,
+        "works_count": 10,
+        "oa_works_count": 5,
+        "cited_by_count": 123
+      },
+      {
+        "year": 2023,
+        "works_count": 16,
+        "oa_works_count": 9,
+        "cited_by_count": 212
+      },
+      {
+        "year": 2024,
+        "works_count": 20,
+        "oa_works_count": 6,
+        "cited_by_count": 206
+      },
+      {
+        "year": 2025,
+        "works_count": 34,
+        "oa_works_count": 14,
+        "cited_by_count": 230
+      },
+      {
+        "year": 2026,
+        "works_count": 13,
+        "oa_works_count": 7,
+        "cited_by_count": 197
+      }
+    ]
+  }
+}
