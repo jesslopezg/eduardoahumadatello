@@ -14,7 +14,7 @@ try:
         title=val(s.get('title') or {},'title')
         if not title: continue
         doi=next((x['external-id-value'] for x in (s.get('external-ids') or {}).get('external-id',[]) if x.get('external-id-type')=='doi' and x.get('external-id-relationship')=='self'),None)
-        works.append(dict(title=title,year=val(s.get('publication-date') or {},'year'),venue=val(s,'journal-title'),doi=doi))
+        works.append(dict(type=s.get('type'),title=title,year=val(s.get('publication-date') or {},'year'),venue=val(s,'journal-title'),doi=doi))
     works.sort(key=lambda x:x['year'] or '',reverse=True)
     data['orcid']=dict(updated=now,works=works)
 except Exception as e: print('ORCID:',e)
