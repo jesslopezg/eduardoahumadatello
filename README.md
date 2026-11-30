@@ -1,5 +1,16 @@
-# Eduardo Ahumada-Tello
+# Eduardo Ahumada-Tello — sitio estático
 
-Academic website migration from the 15 October 2026 WordPress backup to GitHub Pages.
+Primera reconstrucción desde el respaldo de WordPress fechado el 15 de octubre de 2026.
 
-Content and assets are being reconstructed and checked before publication. Do not commit WordPress SQL data, wp-config.php, certificate private keys, or backups.
+## Alcance
+- Páginas de investigación, docencia, publicaciones y contacto.
+- Los textos demostrativos del antiguo tema WordPress se han excluido.
+- Los periodos docentes y datos de contacto son históricos y deben confirmarse.
+- La selección de publicaciones es preliminar y no constituye bibliografía completa.
+- GitHub Pages sirve esta versión sin PHP ni base MySQL.
+
+## Seguridad
+No subir wp-config.php, APP-META.INI, APP-DATA.SQL, claves, respaldo .tar.gz ni certificados SSL. Rotar cualquier credencial del hosting antiguo que siga activa.
+
+## Despliegue
+Configurar GitHub Pages sobre main / (root), y verificar DNS y HTTPS después de validar el sitio. El archivo CNAME reserva el dominio eduardoahumada.org; por sí mismo no modifica DNS.
