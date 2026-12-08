@@ -1,7 +1,35 @@
 {
   "orcid": {
-    "updated": "2026-12-07T23:54:04.605718+00:00",
+    "updated": "2026-12-08T21:58:45.025692+00:00",
     "works": [
+      {
+        "type": "data-set",
+        "title": "Entretenimiento digital por grupos de edad en México",
+        "year": "2026",
+        "venue": "Zenodo",
+        "doi": "10.5281/zenodo.24985215"
+      },
+      {
+        "type": "data-set",
+        "title": "Trámites de gobierno por internet en México",
+        "year": "2026",
+        "venue": "Zenodo",
+        "doi": "10.5281/zenodo.24984965"
+      },
+      {
+        "type": "data-set",
+        "title": "Uso de internet y aprendizaje digital en personas adultas en México",
+        "year": "2026",
+        "venue": "Zenodo",
+        "doi": "10.5281/zenodo.24965339"
+      },
+      {
+        "type": "data-set",
+        "title": "Uso escolar de internet y teléfono celular en México: base integrada de microdatos de la ENDUTIH 2025",
+        "year": "2026",
+        "venue": "Zenodo",
+        "doi": "10.5281/zenodo.24957699"
+      },
       {
         "type": "journal-article",
         "title": "Socioenvironmental Vulnerability Profiles and Health Expenditure in Mexican Households Using Data Science",
@@ -859,22 +887,22 @@
     ]
   },
   "openalex": {
-    "updated": "2026-12-07T23:54:04.605718+00:00",
+    "updated": "2026-12-08T21:58:45.025692+00:00",
     "works": 161,
-    "citations": 1220,
-    "hindex": 16,
+    "citations": 1224,
+    "hindex": 17,
     "years": [
       {
         "year": 2026,
         "works_count": 16,
         "oa_works_count": 7,
-        "cited_by_count": 210
+        "cited_by_count": 212
       },
       {
         "year": 2025,
         "works_count": 34,
         "oa_works_count": 14,
-        "cited_by_count": 231
+        "cited_by_count": 233
       },
       {
         "year": 2024,
