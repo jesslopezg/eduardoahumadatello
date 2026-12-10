@@ -1,6 +1,6 @@
 {
   "orcid": {
-    "updated": "2026-12-08T21:58:45.025692+00:00",
+    "updated": "2026-12-10T00:59:13.017577+00:00",
     "works": [
       {
         "type": "data-set",
@@ -28,7 +28,7 @@
         "title": "Uso escolar de internet y teléfono celular en México: base integrada de microdatos de la ENDUTIH 2025",
         "year": "2026",
         "venue": "Zenodo",
-        "doi": "10.5281/zenodo.24957699"
+        "doi": "10.5281/zenodo.24957700"
       },
       {
         "type": "journal-article",
@@ -887,15 +887,15 @@
     ]
   },
   "openalex": {
-    "updated": "2026-12-08T21:58:45.025692+00:00",
-    "works": 161,
-    "citations": 1224,
+    "updated": "2026-12-10T00:59:13.017577+00:00",
+    "works": 165,
+    "citations": 1225,
     "hindex": 17,
     "years": [
       {
         "year": 2026,
-        "works_count": 16,
-        "oa_works_count": 7,
+        "works_count": 20,
+        "oa_works_count": 11,
         "cited_by_count": 212
       },
       {
@@ -908,7 +908,7 @@
         "year": 2024,
         "works_count": 20,
         "oa_works_count": 6,
-        "cited_by_count": 202
+        "cited_by_count": 203
       },
       {
         "year": 2023,
