@@ -1,7 +1,14 @@
 {
   "orcid": {
-    "updated": "2026-12-10T00:59:13.017577+00:00",
+    "updated": "2026-12-11T03:38:59.238440+00:00",
     "works": [
+      {
+        "type": "data-set",
+        "title": "ICT Use, Technology Adoption Barriers, and Perceived Business Benefits Among 165 Firms in Baja California, Mexico (2025)",
+        "year": "2026",
+        "venue": "Zenodo",
+        "doi": "10.5281/zenodo.25073793"
+      },
       {
         "type": "data-set",
         "title": "Entretenimiento digital por grupos de edad en México",
@@ -28,7 +35,7 @@
         "title": "Uso escolar de internet y teléfono celular en México: base integrada de microdatos de la ENDUTIH 2025",
         "year": "2026",
         "venue": "Zenodo",
-        "doi": "10.5281/zenodo.24957700"
+        "doi": "10.5281/zenodo.24957699"
       },
       {
         "type": "journal-article",
@@ -887,7 +894,7 @@
     ]
   },
   "openalex": {
-    "updated": "2026-12-10T00:59:13.017577+00:00",
+    "updated": "2026-12-11T03:38:59.238440+00:00",
     "works": 165,
     "citations": 1225,
     "hindex": 17,
