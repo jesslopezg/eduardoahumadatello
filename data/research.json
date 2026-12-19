@@ -1,6 +1,6 @@
 {
   "orcid": {
-    "updated": "2026-12-18T16:22:45.499146+00:00",
+    "updated": "2026-12-19T15:30:35.918867+00:00",
     "works": [
       {
         "type": "data-set",
@@ -894,16 +894,16 @@
     ]
   },
   "openalex": {
-    "updated": "2026-12-18T16:22:45.499146+00:00",
+    "updated": "2026-12-19T15:30:35.918867+00:00",
     "works": 162,
-    "citations": 1231,
+    "citations": 1244,
     "hindex": 17,
     "years": [
       {
         "year": 2026,
         "works_count": 21,
         "oa_works_count": 12,
-        "cited_by_count": 216
+        "cited_by_count": 219
       },
       {
         "year": 2025,
@@ -915,13 +915,13 @@
         "year": 2024,
         "works_count": 20,
         "oa_works_count": 6,
-        "cited_by_count": 201
+        "cited_by_count": 205
       },
       {
         "year": 2023,
         "works_count": 16,
         "oa_works_count": 8,
-        "cited_by_count": 205
+        "cited_by_count": 208
       },
       {
         "year": 2022,
@@ -933,19 +933,19 @@
         "year": 2021,
         "works_count": 10,
         "oa_works_count": 4,
-        "cited_by_count": 102
+        "cited_by_count": 103
       },
       {
         "year": 2020,
         "works_count": 12,
         "oa_works_count": 3,
-        "cited_by_count": 63
+        "cited_by_count": 64
       },
       {
         "year": 2019,
         "works_count": 11,
         "oa_works_count": 6,
-        "cited_by_count": 31
+        "cited_by_count": 32
       },
       {
         "year": 2018,
@@ -956,7 +956,7 @@
       {
         "year": 2017,
         "works_count": 6,
-        "oa_works_count": 3,
+        "oa_works_count": 5,
         "cited_by_count": 14
       },
       {
