@@ -1,6 +1,6 @@
 {
   "orcid": {
-    "updated": "2026-12-28T20:55:44.438927+00:00",
+    "updated": "2026-12-29T18:08:57.691225+00:00",
     "works": [
       {
         "type": "data-set",
@@ -894,16 +894,16 @@
     ]
   },
   "openalex": {
-    "updated": "2026-12-28T20:55:44.438927+00:00",
+    "updated": "2026-12-29T18:08:57.691225+00:00",
     "works": 162,
-    "citations": 1250,
+    "citations": 1254,
     "hindex": 17,
     "years": [
       {
         "year": 2026,
         "works_count": 21,
         "oa_works_count": 12,
-        "cited_by_count": 223
+        "cited_by_count": 226
       },
       {
         "year": 2025,
@@ -963,7 +963,7 @@
         "year": 2016,
         "works_count": 2,
         "oa_works_count": 2,
-        "cited_by_count": 9
+        "cited_by_count": 10
       },
       {
         "year": 2015,
