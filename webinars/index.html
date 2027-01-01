@@ -1,15 +1,68 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<meta name="referrer" content="no-referrer">
-<meta http-equiv="refresh" content="0; url=https://ieee-tems-webinars-2027.chalky-stone-1058.chatgpt.site">
-<title>IEEE TEMS · Webinars 2027</title>
-<style>
-:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#123c54;background:#f2f7fa}*{box-sizing:border-box}body{min-height:100vh;margin:0;display:grid;place-items:center;padding:24px}main{max-width:440px;padding:32px;background:#fff;border:1px solid #dce6ed;border-radius:12px;box-shadow:0 8px 32px #123c5410}h1{font-size:1.6rem;margin:0 0 12px}p{line-height:1.55;color:#536c7c}a{display:inline-block;padding:12px 18px;background:#006b9d;color:#fff;border-radius:6px;text-decoration:none;font-weight:650}a:focus-visible{outline:3px solid #74c7e9;outline-offset:3px}
-</style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#003b5c"><meta name="description" content="IEEE TEMS internal webinar planning dashboard.">
+<title>IEEE TEMS | Webinar Series 2027</title>
+<link rel="stylesheet" href="style.css">
+<meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://hhvilqwdonbwvajmckrr.supabase.co; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'"><script src="bootstrap.js" defer></script>
 </head>
-<body><main><h1>IEEE TEMS · Webinars 2027</h1><p>Authorized team members are redirected to the shared webinar dashboard. Sign in with your authorized account to edit the schedule.</p><a href="https://ieee-tems-webinars-2027.chalky-stone-1058.chatgpt.site" rel="noreferrer">Open dashboard</a></main></body>
+<body>
+<header class="masthead">
+ <div class="brand"><span class="wordmark">IEEE</span><span class="brand-rule"></span><div><b>TEMS</b><small>Technology & Engineering Management Society</small></div></div>
+ <div class="internal"><span class="lock" aria-hidden="true">▣</span> Internal planning <span class="head-divider"></span> 2027</div>
+</header>
+<section id="authPanel" class="auth-wrap" aria-labelledby="authHeading">
+ <div class="auth-card"><div class="overline">IEEE TEMS · INTERNAL ACCESS</div><h1 id="authHeading">Webinar Series 2027</h1><p id="authIntro">Sign in with your authorized email to manage the shared TAC and Education schedule.</p>
+ <form id="authForm" class="auth-form">
+  <label>Email<input name="email" type="email" autocomplete="email" required maxlength="250" placeholder="name@ieee.org"></label>
+  <label id="codeField" hidden>One-time invitation code<input name="code" type="password" autocomplete="one-time-code" maxlength="28"></label>
+  <label><span id="passwordLabel">Password</span><input name="password" type="password" autocomplete="current-password" required maxlength="100"></label>
+  <button class="button primary" id="authSubmit" type="submit">Sign in</button>
+  <p role="alert" id="authMessage" class="auth-message" hidden></p>
+ </form>
+ <div class="auth-switch"><button id="switchAuth" class="text-button" type="button">First time? Activate your access</button></div><p class="auth-disclaimer">Only invited team members can view or edit the schedule. No webinar information is stored in the public website repository.</p>
+ </div>
+</section>
+<main id="dashboard" hidden>
+ <div class="intro"><div><div class="overline">TECHNICAL ACTIVITIES & EDUCATION</div><h1>Webinar Series 2027</h1><p>Executive planning dashboard <span class="separator">·</span> Calendar and speaker pipeline</p></div><button id="sourceBtn" class="button secondary"><span aria-hidden="true">▤</span> Source & notes</button></div>
+ <div id="syncBar" class="sync-bar" role="status"><span id="syncState">Loading shared schedule…</span><div class="sync-actions"><button type="button" class="text-button" id="refreshData">Refresh</button><button type="button" class="text-button" id="signOut">Sign out</button></div></div>
+ <nav class="series-tabs" aria-label="Webinar series">
+  <button class="series active" data-series="All" aria-pressed="true">All Webinars <span id="allCount"></span></button>
+  <button class="series" data-series="TAC" aria-pressed="false"><span class="series-dot tac"></span> TAC <span id="tacCount"></span></button>
+  <button class="series" data-series="Education" aria-pressed="false"><span class="series-dot education"></span> Education <span id="eduCount"></span></button>
+ </nav>
+ <div class="scopebar"><div id="scopeLabel">All series</div><label class="toggle"><input type="checkbox" id="includeLog" checked><span class="switch"></span> Include original log entries</label></div>
+ <section class="metrics" aria-label="Key metrics">
+  <article class="metric total"><div class="metric-label">Total records</div><div class="metric-value" id="kTotal">—</div><div class="metric-caption" id="kTotalSub"></div></article>
+  <article class="metric"><div class="metric-label"><i class="status-dot confirmed"></i>Confirmed</div><div class="metric-value" id="kConfirmed">—</div><div class="metric-caption" id="kConfirmedSub"></div></article>
+  <article class="metric"><div class="metric-label"><i class="status-dot proposed"></i>Awaiting reply</div><div class="metric-value" id="kPending">—</div><div class="metric-caption">Proposed or offered</div></article>
+  <article class="metric"><div class="metric-label"><i class="status-dot tentative"></i>Tentative</div><div class="metric-value" id="kTentative">—</div><div class="metric-caption" id="kTentativeSub"></div></article>
+  <article class="metric"><div class="metric-label"><i class="status-dot cancelled"></i>Cancelled</div><div class="metric-value" id="kCancelled">—</div><div class="metric-caption">Retained in records</div></article>
+ </section>
+ <section class="insights">
+  <article class="panel volume"><div class="panel-heading"><div><h2>Annual program</h2><p>Webinar records by month</p></div><div class="legend"><span><i class="series-dot tac"></i>TAC</span><span><i class="series-dot education"></i>Education</span></div></div><div id="monthlyChart" class="monthly" role="group" aria-label="Select a month to filter the schedule"></div><div class="chart-foot">Select a month to filter the schedule.</div></article>
+  <article class="panel readiness"><div class="panel-heading"><div><h2>Scheduling readiness</h2><p>Confirmation status by series</p></div></div><div id="readiness"></div><div class="attention"><div class="attention-head"><span class="warning-icon">!</span><b>Needs review</b></div><div id="attention"></div><button class="text-button" id="reviewBtn">Show time review records</button></div></article>
+ </section>
+ <section class="panel ta-panel" aria-labelledby="taHeading"><div class="panel-heading"><div><h2 id="taHeading">Technical Activities</h2><p>Assign and filter by the technical activity of each webinar.</p></div></div><div id="taBreakdown" class="ta-breakdown"></div></section>
+ <section class="panel schedule-panel" id="schedule">
+  <div class="panel-heading schedule-heading"><div><h2>Webinar schedule</h2><p id="scheduleSub">All records, ordered by program date</p></div><button id="exportBtn" class="button secondary export">Export CSV</button></div>
+  <div class="tools">
+    <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search speaker, title, institution…" aria-label="Search webinar records"></div>
+    <label class="select-wrap"><span class="sr-only">Status</span><select id="status"><option value="All">All statuses</option><option>Confirmed</option><option>Proposed</option><option>Offered</option><option>Tentative</option><option>Cancelled</option></select></label>
+    <label class="select-wrap ta-select"><span class="sr-only">Technical Activity</span><select id="taFilter"><option value="All">All TAs</option></select></label><label class="select-wrap"><span class="sr-only">Month</span><select id="month"><option value="All">All months</option></select></label>
+    <div class="view-toggle" aria-label="Schedule view"><button data-view="list" class="active" aria-pressed="true"><span>☷</span> List</button><button data-view="calendar" aria-pressed="false"><span>▦</span> Calendar</button></div>
+    <button id="clearFilters" class="text-button clear">Reset</button>
+  </div>
+  <div id="filterInfo" class="filter-info" aria-live="polite"></div>
+  <div id="tableView" class="table-wrap"><table><thead><tr><th>Date & time <small>Tijuana</small></th><th>Series / TA</th><th>Webinar / speaker</th><th>Status</th><th>Edit</th></tr></thead><tbody id="webinarRows"></tbody></table></div>
+  <div id="calendarView" hidden></div>
+  <div class="table-footer"><span id="footerCount"></span><span>Shared schedule · original source retained</span></div>
+ </section>
+ <footer><span>IEEE TEMS · Internal planning dashboard</span><span>Shared schedule · 2027</span></footer>
+</main>
+<dialog id="detailDialog" class="detail-dialog"><div id="detailBody"></div></dialog>
+<dialog id="sourceDialog" class="detail-dialog source-dialog"><div class="dialog-header"><div><div class="overline">DATA & METHODOLOGY</div><h2>Source and notes</h2></div><button class="close-button" data-close="sourceDialog" aria-label="Close">×</button></div><div class="dialog-content" id="sourceContent"></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body>
 </html>
